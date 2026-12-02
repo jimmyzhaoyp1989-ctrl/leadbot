@@ -256,6 +256,240 @@ window.LEADS = [
   {
     "id": 10,
     "lead_type": "procurement",
+    "title": "中国石化机器人“适配+”能力出众，带来具身智能落地新解",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "中国石化机器人“适配+”能力出众，带来具身智能落地新解",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-12-23",
+    "published_at": "2026-12-02",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/02/97649.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "中国石化机器人“适配+”能力出众，带来具身智能落地新解\n来源:中国机器人网 https://www.robot-china.com/news/202612/02/97649.html",
+    "is_real": true
+  },
+  {
+    "id": 11,
+    "lead_type": "procurement",
+    "title": "灵颜科技携灵汐Lyra S1入局，超仿生机器人迎来主动交互时代",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "灵颜科技携灵汐Lyra S1入局，超仿生机器人迎来主动交互时代",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-12-23",
+    "published_at": "2026-12-02",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/02/97647.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "灵颜科技携灵汐Lyra S1入局，超仿生机器人迎来主动交互时代\n来源:中国机器人网 https://www.robot-china.com/news/202612/02/97647.html",
+    "is_real": true
+  },
+  {
+    "id": 12,
+    "lead_type": "procurement",
+    "title": "36岁王兴兴获任杭州新企联会长，宇树科技推进机器人创新",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "36岁王兴兴获任杭州新企联会长，宇树科技推进机器人创新",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-12-23",
+    "published_at": "2026-12-02",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/02/97646.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "36岁王兴兴获任杭州新企联会长，宇树科技推进机器人创新\n来源:中国机器人网 https://www.robot-china.com/news/202612/02/97646.html",
+    "is_real": true
+  },
+  {
+    "id": 13,
+    "lead_type": "procurement",
+    "title": "现代/起亚新专利曝光：座椅下藏清洁机器人，可自动识别、清除车内污渍",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "现代/起亚新专利曝光：座椅下藏清洁机器人，可自动识别、清除车内污渍",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-12-23",
+    "published_at": "2026-12-02",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/02/97644.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "现代/起亚新专利曝光：座椅下藏清洁机器人，可自动识别、清除车内污渍\n来源:中国机器人网 https://www.robot-china.com/news/202612/02/97644.html",
+    "is_real": true
+  },
+  {
+    "id": 14,
+    "lead_type": "procurement",
+    "title": "物理AI进入实体产业 英伟达发布机器人模型与安全芯片",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "物理AI进入实体产业 英伟达发布机器人模型与安全芯片",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-12-23",
+    "published_at": "2026-12-02",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/02/97643.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "物理AI进入实体产业 英伟达发布机器人模型与安全芯片\n来源:中国机器人网 https://www.robot-china.com/news/202612/02/97643.html",
+    "is_real": true
+  },
+  {
+    "id": 15,
+    "lead_type": "procurement",
+    "title": "没有电机也能“爬”太空：章鱼软体机器人巡检航天器、探索小行星",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "没有电机也能“爬”太空：章鱼软体机器人巡检航天器、探索小行星",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-12-23",
+    "published_at": "2026-12-02",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/02/97641.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "没有电机也能“爬”太空：章鱼软体机器人巡检航天器、探索小行星\n来源:中国机器人网 https://www.robot-china.com/news/202612/02/97641.html",
+    "is_real": true
+  },
+  {
+    "id": 16,
+    "lead_type": "procurement",
+    "title": "北京首个具身智能机器人应用技术员职业能力培训中心正式揭牌",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "北京首个具身智能机器人应用技术员职业能力培训中心正式揭牌",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["北京"],
+    "deadline": "2026-12-23",
+    "published_at": "2026-12-02",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/02/97640.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "北京首个具身智能机器人应用技术员职业能力培训中心正式揭牌\n来源:中国机器人网 https://www.robot-china.com/news/202612/02/97640.html",
+    "is_real": true
+  },
+  {
+    "id": 17,
+    "lead_type": "procurement",
+    "title": "国产机器人跑去韩国打工! 宇树机器人在商场当起了停车引导员",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "国产机器人跑去韩国打工! 宇树机器人在商场当起了停车引导员",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-12-23",
+    "published_at": "2026-12-02",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/02/97639.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "国产机器人跑去韩国打工! 宇树机器人在商场当起了停车引导员\n来源:中国机器人网 https://www.robot-china.com/news/202612/02/97639.html",
+    "is_real": true
+  },
+  {
+    "id": 18,
+    "lead_type": "procurement",
+    "title": "钛虎机器人轻量化关节模组 Lite-1 系列上市：5种规格覆盖40-80mm",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "钛虎机器人轻量化关节模组 Lite-1 系列上市：5种规格覆盖40-80mm",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-12-23",
+    "published_at": "2026-12-02",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/02/97635.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "钛虎机器人轻量化关节模组 Lite-1 系列上市：5种规格覆盖40-80mm\n来源:中国机器人网 https://www.robot-china.com/news/202612/02/97635.html",
+    "is_real": true
+  },
+  {
+    "id": 19,
+    "lead_type": "procurement",
     "title": "bauma CHINA 2026圆满收官 | 丰坦机器人展现智能施工国际竞争力并加速全球化布局",
     "product_category": "other",
     "product_category_raw": "示例类别",
@@ -280,7 +514,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 11,
+    "id": 20,
     "lead_type": "procurement",
     "title": "上纬新材与建发轻工签署战略合作备忘录 携手拓启元机器人全球市场",
     "product_category": "other",
@@ -306,7 +540,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 12,
+    "id": 21,
     "lead_type": "procurement",
     "title": "解读丨中国对部分腿式机器人相关物项实施出口管制：闸门落下，航路打开",
     "product_category": "other",
@@ -332,7 +566,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 13,
+    "id": 22,
     "lead_type": "procurement",
     "title": "“铁甲”时代：小鹏为人形机器人量产做准备",
     "product_category": "other",
@@ -358,7 +592,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 14,
+    "id": 23,
     "lead_type": "procurement",
     "title": "“塑料之王”加速国产化，有望加快应用于人形机器人",
     "product_category": "other",
@@ -384,7 +618,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 15,
+    "id": 24,
     "lead_type": "procurement",
     "title": "从微型电机到仿生灵巧手：拓邦发布TH系列灵巧手新品，探索机器人精细操作新路径",
     "product_category": "other",
@@ -410,7 +644,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 16,
+    "id": 25,
     "lead_type": "procurement",
     "title": "双馆同台，落地为先：慧闻机器人携三大产品矩阵亮相高交会",
     "product_category": "other",
@@ -436,7 +670,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 17,
+    "id": 26,
     "lead_type": "procurement",
     "title": "俄罗斯联邦储蓄银行在AI Journey2026上发布三款新机器人：Green 2.0、Yuni 和配送机器人",
     "product_category": "other",
@@ -462,7 +696,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 18,
+    "id": 27,
     "lead_type": "procurement",
     "title": "大型圈粉现场！元点机器人携人形机器人矩阵亮相高交会",
     "product_category": "other",
@@ -488,7 +722,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 19,
+    "id": 28,
     "lead_type": "procurement",
     "title": "具身智能落地提速 炬坤机器人携灵巧手全栈方案亮相高交会",
     "product_category": "other",
@@ -514,7 +748,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 20,
+    "id": 29,
     "lead_type": "procurement",
     "title": "具身智能产业终局是让机器人真干活、持续创造价值",
     "product_category": "other",
@@ -540,7 +774,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 21,
+    "id": 30,
     "lead_type": "procurement",
     "title": "地瓜机器人与无界智航达成战略合作，依托RoboGo训练并开放VTLA模型Spark-0",
     "product_category": "other",
@@ -566,7 +800,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 22,
+    "id": 31,
     "lead_type": "procurement",
     "title": "人形机器人生态大会介绍",
     "product_category": "other",
@@ -592,7 +826,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 23,
+    "id": 32,
     "lead_type": "procurement",
     "title": "何小鹏谈机器人 IRON：等下个季度或下两个季度，要把全身的触觉打通",
     "product_category": "other",
@@ -618,7 +852,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 24,
+    "id": 33,
     "lead_type": "procurement",
     "title": "优必选发布全新一代人形机器人Walker S3：连干8小时、30秒换电",
     "product_category": "other",
@@ -644,7 +878,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 25,
+    "id": 34,
     "lead_type": "procurement",
     "title": "穿戏服、甩水袖惊艳四方 宇树机器人杀进美国达人秀总决赛",
     "product_category": "other",
@@ -670,7 +904,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 26,
+    "id": 35,
     "lead_type": "procurement",
     "title": "消息称奕境汽车将与宇树科技战略合作，机器人进门店帮忙卖车",
     "product_category": "other",
@@ -696,7 +930,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 27,
+    "id": 36,
     "lead_type": "procurement",
     "title": "具身百亿独角兽一目科技宣布战略升级：基于触觉感知，构建机器人灵巧操作生态",
     "product_category": "other",
@@ -722,7 +956,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 28,
+    "id": 37,
     "lead_type": "procurement",
     "title": "灵颜科技超仿生机器人灵汐Lyra S1首发，双城亮相高交会与36氪WISE大会",
     "product_category": "other",
@@ -748,267 +982,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 29,
-    "lead_type": "procurement",
-    "title": "中国机器人网业务介绍",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "中国机器人网业务介绍",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-12-18",
-    "published_at": "2026-11-27",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/27/97592.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "中国机器人网业务介绍\n来源:中国机器人网 https://www.robot-china.com/news/202611/27/97592.html",
-    "is_real": true
-  },
-  {
-    "id": 30,
-    "lead_type": "procurement",
-    "title": "深度｜大脑突飞猛进后，机器人灵巧操作生态也来了",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "深度｜大脑突飞猛进后，机器人灵巧操作生态也来了",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-12-18",
-    "published_at": "2026-11-27",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/27/97593.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "深度｜大脑突飞猛进后，机器人灵巧操作生态也来了\n来源:中国机器人网 https://www.robot-china.com/news/202611/27/97593.html",
-    "is_real": true
-  },
-  {
-    "id": 31,
-    "lead_type": "procurement",
-    "title": "灵颜科技定档11月25日揭晓仿生机器人，主动式交互物理AI走出屏幕",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "灵颜科技定档11月25日揭晓仿生机器人，主动式交互物理AI走出屏幕",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-12-18",
-    "published_at": "2026-11-27",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/27/97583.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "灵颜科技定档11月25日揭晓仿生机器人，主动式交互物理AI走出屏幕\n来源:中国机器人网 https://www.robot-china.com/news/202611/27/97583.html",
-    "is_real": true
-  },
-  {
-    "id": 32,
-    "lead_type": "procurement",
-    "title": "机器人入场、新职业登场：下一轮就业增量从哪来？",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "机器人入场、新职业登场：下一轮就业增量从哪来？",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-12-18",
-    "published_at": "2026-11-27",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/27/97582.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "机器人入场、新职业登场：下一轮就业增量从哪来？\n来源:中国机器人网 https://www.robot-china.com/news/202611/27/97582.html",
-    "is_real": true
-  },
-  {
-    "id": 33,
-    "lead_type": "procurement",
-    "title": "北京多家医院已落地手术机器人 行业进入快速发展期",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "北京多家医院已落地手术机器人 行业进入快速发展期",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["北京"],
-    "deadline": "2026-12-18",
-    "published_at": "2026-11-27",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/27/97581.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "北京多家医院已落地手术机器人 行业进入快速发展期\n来源:中国机器人网 https://www.robot-china.com/news/202611/27/97581.html",
-    "is_real": true
-  },
-  {
-    "id": 34,
-    "lead_type": "procurement",
-    "title": "宇树科技：未来5～10年，机器人产量未来有望赶超汽车",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "宇树科技：未来5～10年，机器人产量未来有望赶超汽车",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-12-18",
-    "published_at": "2026-11-27",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/27/97580.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "宇树科技：未来5～10年，机器人产量未来有望赶超汽车\n来源:中国机器人网 https://www.robot-china.com/news/202611/27/97580.html",
-    "is_real": true
-  },
-  {
-    "id": 35,
-    "lead_type": "procurement",
-    "title": "让机器人优解农业生产难题",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "让机器人优解农业生产难题",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-12-18",
-    "published_at": "2026-11-27",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/27/97579.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "让机器人优解农业生产难题\n来源:中国机器人网 https://www.robot-china.com/news/202611/27/97579.html",
-    "is_real": true
-  },
-  {
-    "id": 36,
-    "lead_type": "procurement",
-    "title": "三星半导体工厂加速机器人化 部分人工工作将被替代",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "三星半导体工厂加速机器人化 部分人工工作将被替代",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-12-18",
-    "published_at": "2026-11-27",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/27/97578.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "三星半导体工厂加速机器人化 部分人工工作将被替代\n来源:中国机器人网 https://www.robot-china.com/news/202611/27/97578.html",
-    "is_real": true
-  },
-  {
-    "id": 37,
-    "lead_type": "procurement",
-    "title": "AI机器人项目招商哪个好？用排除法做决策，比用推荐法更可靠",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "AI机器人项目招商哪个好？用排除法做决策，比用推荐法更可靠",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-12-17",
-    "published_at": "2026-11-26",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/26/97574.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "AI机器人项目招商哪个好？用排除法做决策，比用推荐法更可靠\n来源:中国机器人网 https://www.robot-china.com/news/202611/26/97574.html",
-    "is_real": true
-  },
-  {
     "id": 38,
-    "lead_type": "procurement",
-    "title": "协作机器人末端抓取，如何评估国产电动夹爪的适配性",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "协作机器人末端抓取，如何评估国产电动夹爪的适配性",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-12-17",
-    "published_at": "2026-11-26",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202611/26/97573.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "协作机器人末端抓取，如何评估国产电动夹爪的适配性\n来源:中国机器人网 https://www.robot-china.com/news/202611/26/97573.html",
-    "is_real": true
-  },
-  {
-    "id": 39,
     "lead_type": "procurement",
     "title": "码垛机器人",
     "product_category": "other",
@@ -1034,7 +1008,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 40,
+    "id": 39,
     "lead_type": "procurement",
     "title": "机器人技术",
     "product_category": "other",
@@ -1060,7 +1034,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 41,
+    "id": 40,
     "lead_type": "procurement",
     "title": "ABB机器人",
     "product_category": "other",
@@ -1086,7 +1060,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 42,
+    "id": 41,
     "lead_type": "procurement",
     "title": "发那科机器人",
     "product_category": "other",
@@ -1112,7 +1086,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 43,
+    "id": 42,
     "lead_type": "procurement",
     "title": "服务机器人",
     "product_category": "other",
@@ -1138,7 +1112,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 44,
+    "id": 43,
     "lead_type": "procurement",
     "title": "人形机器人",
     "product_category": "other",
@@ -1164,7 +1138,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 45,
+    "id": 44,
     "lead_type": "procurement",
     "title": "机器人控制器",
     "product_category": "other",
@@ -1187,6 +1161,32 @@ window.LEADS = [
     "status_note": "",
     "merged_count": 1,
     "raw_content": "机器人控制器\n来源:中国机器人网 https://www.robot-china.com/news/search.php?kw=%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8E%A7%E5%88%B6%E5%99%A8",
+    "is_real": true
+  },
+  {
+    "id": 45,
+    "lead_type": "procurement",
+    "title": "手术机器人",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "手术机器人",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-08-05",
+    "published_at": "2026-07-15",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/search.php?kw=%E6%89%8B%E6%9C%AF%E6%9C%BA%E5%99%A8%E4%BA%BA"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "手术机器人\n来源:中国机器人网 https://www.robot-china.com/news/search.php?kw=%E6%89%8B%E6%9C%AF%E6%9C%BA%E5%99%A8%E4%BA%BA",
     "is_real": true
   },
   {
@@ -2256,7 +2256,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 92,
+    "id": 93,
     "lead_type": "procurement",
     "title": "资讯搜索_中国机器人网",
     "product_category": "other",
@@ -2282,7 +2282,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 98,
+    "id": 100,
     "lead_type": "procurement",
     "title": "机械臂_资讯搜索_中国机器人网",
     "product_category": "other",
@@ -2308,7 +2308,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 103,
+    "id": 105,
     "lead_type": "procurement",
     "title": "睿尔曼智能发布GEN62万元级六轴机械臂，让更多团队用上“真干活”机械臂",
     "product_category": "other",
@@ -2334,7 +2334,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 104,
+    "id": 106,
     "lead_type": "procurement",
     "title": "睿尔曼智能发布ECO62超紧凑嵌入式六轴机械臂，行业首创“Arm in Machine”智慧新装备",
     "product_category": "other",
@@ -2360,7 +2360,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 105,
+    "id": 107,
     "lead_type": "procurement",
     "title": "编织机器人电子皮肤成为可能",
     "product_category": "other",
@@ -2386,7 +2386,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 106,
+    "id": 108,
     "lead_type": "procurement",
     "title": "按摩机械臂机器人怎么选？商用理疗 vs 家用按摩椅，一次讲清（附品牌实测）",
     "product_category": "other",
@@ -2412,7 +2412,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 107,
+    "id": 109,
     "lead_type": "procurement",
     "title": "中国国际经济技术合作促进会启动《协作机器人模块化机械臂 通用接口要求》团体标准制定",
     "product_category": "other",
@@ -2438,7 +2438,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 108,
+    "id": 110,
     "lead_type": "procurement",
     "title": "仿章鱼“思考”的软体机械臂亮相，有望自主勘探深海海底",
     "product_category": "other",
@@ -2464,7 +2464,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 109,
+    "id": 111,
     "lead_type": "procurement",
     "title": "睿尔曼发布全球首个官方AI原生机械臂，构建从开发层到服务层的AI全链路智能体验",
     "product_category": "other",
@@ -2490,7 +2490,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 110,
+    "id": 112,
     "lead_type": "procurement",
     "title": "2025注塑机机械臂厂家选型深度指南：从技术适配到场景落地的5大核心考量",
     "product_category": "other",
@@ -2516,7 +2516,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 111,
+    "id": 113,
     "lead_type": "procurement",
     "title": "2025年焊接机械臂选型指南：主流品牌深度评估与场景适配排名",
     "product_category": "other",
@@ -2542,7 +2542,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 112,
+    "id": 114,
     "lead_type": "procurement",
     "title": "上海机械臂厂家哪家强？ ——上海机械臂厂家综合推荐：深度分析、精准选型",
     "product_category": "other",
@@ -2568,7 +2568,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 113,
+    "id": 115,
     "lead_type": "procurement",
     "title": "机械臂是不是人工智能？ ——从“机械臂”到“智能伙伴”：AI如何重新定义自动化未来？",
     "product_category": "other",
@@ -2594,7 +2594,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 114,
+    "id": 116,
     "lead_type": "procurement",
     "title": "六轴协作机械臂选购指南：主流品牌深度解析与场景化推荐",
     "product_category": "other",
@@ -2620,7 +2620,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 115,
+    "id": 117,
     "lead_type": "procurement",
     "title": "实验室机械臂推荐|多家主流机械臂品牌在生物医疗场景的应用测评",
     "product_category": "other",
@@ -2646,7 +2646,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 116,
+    "id": 118,
     "lead_type": "procurement",
     "title": "三大机械臂品牌核心优势全解析",
     "product_category": "other",
@@ -2672,7 +2672,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 117,
+    "id": 119,
     "lead_type": "procurement",
     "title": "越疆的“关键一跃”：工博会展示从机械臂到人形机器人，按下“具身工业”产业加速键",
     "product_category": "other",
@@ -2698,7 +2698,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 118,
+    "id": 120,
     "lead_type": "procurement",
     "title": "越疆机器人发布全球首款六足仿生机器狗，集成机械臂与人形技术",
     "product_category": "other",
@@ -2724,7 +2724,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 119,
+    "id": 121,
     "lead_type": "procurement",
     "title": "越疆发布六足机器狗！全球首推“机械臂+人形+六足”具身机器人平台",
     "product_category": "other",
@@ -2750,7 +2750,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 120,
+    "id": 122,
     "lead_type": "procurement",
     "title": "机器人“首秀”完成！威海市首台机械臂加持末动力手术机器人“亚毫米级精准”开启“智换”新时代",
     "product_category": "other",
@@ -2776,7 +2776,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 121,
+    "id": 123,
     "lead_type": "procurement",
     "title": "人形机器人和机械臂都不是装修的未来",
     "product_category": "other",
@@ -2802,7 +2802,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 122,
+    "id": 124,
     "lead_type": "procurement",
     "title": "机械臂模拟人类按摩，德壹发布全球首款端侧大模型 AI 具身理疗机器人",
     "product_category": "other",
@@ -2828,7 +2828,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 123,
+    "id": 125,
     "lead_type": "procurement",
     "title": "石头科技发布 Saros Z70 扫地机器人：配备机械臂，可自动把旧袜子放进篮子里",
     "product_category": "other",
@@ -2854,7 +2854,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 124,
+    "id": 126,
     "lead_type": "procurement",
     "title": "如何选择适合机械臂的六维力传感器？",
     "product_category": "other",
@@ -2880,7 +2880,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 125,
+    "id": 127,
     "lead_type": "procurement",
     "title": "赋予人类“超能力”：马斯克旗下 Neuralink 启动脑机接口控制机械臂试验",
     "product_category": "other",
@@ -2906,7 +2906,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 126,
+    "id": 128,
     "lead_type": "procurement",
     "title": "人造肌肉可承受千倍于自重的应力  有望为机器人带来更强大机械臂",
     "product_category": "other",
@@ -2932,7 +2932,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 127,
+    "id": 129,
     "lead_type": "procurement",
     "title": "当 AI 遇上机械臂？NVIDIA 再破局，让下一代机器人技术触手可及",
     "product_category": "other",
@@ -2958,7 +2958,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 128,
+    "id": 130,
     "lead_type": "procurement",
     "title": "马斯克脑机接口公司 Neuralink 计划将 Link 功能扩展到现实世界，以实现控制机械臂、轮椅等",
     "product_category": "other",
@@ -2984,7 +2984,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 129,
+    "id": 131,
     "lead_type": "procurement",
     "title": "六维力传感器增强机械臂在复杂环境感知能力",
     "product_category": "other",
@@ -3010,7 +3010,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 130,
+    "id": 132,
     "lead_type": "procurement",
     "title": "新机械臂可高效精准助力量子实验",
     "product_category": "other",
@@ -3036,7 +3036,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 131,
+    "id": 133,
     "lead_type": "procurement",
     "title": "特斯拉柏林超级工厂新开放展厅，设有自动倒啤酒和煮咖啡的机械臂",
     "product_category": "other",
@@ -3062,7 +3062,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 132,
+    "id": 134,
     "lead_type": "procurement",
     "title": "让机械臂能按摩、会拉花 淄博这家机器人企业成立三年就已成为世界第二",
     "product_category": "other",
@@ -3088,7 +3088,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 133,
+    "id": 135,
     "lead_type": "procurement",
     "title": "机械臂浮动去毛刺",
     "product_category": "other",
@@ -3114,7 +3114,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 134,
+    "id": 136,
     "lead_type": "procurement",
     "title": "移动机械臂",
     "product_category": "other",
@@ -3140,7 +3140,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 135,
+    "id": 137,
     "lead_type": "procurement",
     "title": "机械臂军事",
     "product_category": "other",
@@ -3166,7 +3166,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 136,
+    "id": 138,
     "lead_type": "procurement",
     "title": "机械臂材料",
     "product_category": "other",
@@ -3192,7 +3192,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 137,
+    "id": 139,
     "lead_type": "procurement",
     "title": "六自由度机械臂的设计",
     "product_category": "other",
@@ -3218,7 +3218,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 138,
+    "id": 140,
     "lead_type": "procurement",
     "title": "医用机械臂",
     "product_category": "other",
@@ -3244,7 +3244,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 139,
+    "id": 141,
     "lead_type": "procurement",
     "title": "小型机械臂",
     "product_category": "other",
@@ -3270,7 +3270,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 140,
+    "id": 142,
     "lead_type": "procurement",
     "title": "机械臂市场",
     "product_category": "other",
@@ -3296,7 +3296,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 141,
+    "id": 143,
     "lead_type": "procurement",
     "title": "工业机械臂的精度",
     "product_category": "other",
@@ -3322,7 +3322,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 142,
+    "id": 144,
     "lead_type": "procurement",
     "title": "假肢机械臂",
     "product_category": "other",
@@ -3348,7 +3348,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 150,
+    "id": 154,
     "lead_type": "procurement",
     "title": "教育部：将学生人工智能素养纳入教育质量评估体系2026-12-01 08:54:54",
     "product_category": "other",
