@@ -2258,32 +2258,6 @@ window.LEADS = [
   {
     "id": 92,
     "lead_type": "procurement",
-    "title": "资讯搜索_中国机器人网",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "资讯搜索_中国机器人网",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2026-08-05",
-    "published_at": "2026-07-15",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/search.php"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "资讯搜索_中国机器人网\n来源:中国机器人网 https://www.robot-china.com/news/search.php",
-    "is_real": true
-  },
-  {
-    "id": 98,
-    "lead_type": "procurement",
     "title": "机械臂_资讯搜索_中国机器人网",
     "product_category": "other",
     "product_category_raw": "示例类别",
@@ -2308,7 +2282,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 104,
+    "id": 98,
     "lead_type": "procurement",
     "title": "睿尔曼智能发布GEN62万元级六轴机械臂，让更多团队用上“真干活”机械臂",
     "product_category": "other",
@@ -2334,7 +2308,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 105,
+    "id": 99,
     "lead_type": "procurement",
     "title": "睿尔曼智能发布ECO62超紧凑嵌入式六轴机械臂，行业首创“Arm in Machine”智慧新装备",
     "product_category": "other",
@@ -2360,7 +2334,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 106,
+    "id": 100,
     "lead_type": "procurement",
     "title": "编织机器人电子皮肤成为可能",
     "product_category": "other",
@@ -2386,7 +2360,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 107,
+    "id": 101,
     "lead_type": "procurement",
     "title": "按摩机械臂机器人怎么选？商用理疗 vs 家用按摩椅，一次讲清（附品牌实测）",
     "product_category": "other",
@@ -2412,7 +2386,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 108,
+    "id": 102,
     "lead_type": "procurement",
     "title": "中国国际经济技术合作促进会启动《协作机器人模块化机械臂 通用接口要求》团体标准制定",
     "product_category": "other",
@@ -2438,7 +2412,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 109,
+    "id": 103,
     "lead_type": "procurement",
     "title": "仿章鱼“思考”的软体机械臂亮相，有望自主勘探深海海底",
     "product_category": "other",
@@ -2464,7 +2438,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 110,
+    "id": 104,
     "lead_type": "procurement",
     "title": "睿尔曼发布全球首个官方AI原生机械臂，构建从开发层到服务层的AI全链路智能体验",
     "product_category": "other",
@@ -2490,7 +2464,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 111,
+    "id": 105,
     "lead_type": "procurement",
     "title": "2025注塑机机械臂厂家选型深度指南：从技术适配到场景落地的5大核心考量",
     "product_category": "other",
@@ -2516,7 +2490,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 112,
+    "id": 106,
     "lead_type": "procurement",
     "title": "2025年焊接机械臂选型指南：主流品牌深度评估与场景适配排名",
     "product_category": "other",
@@ -2542,7 +2516,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 113,
+    "id": 107,
     "lead_type": "procurement",
     "title": "上海机械臂厂家哪家强？ ——上海机械臂厂家综合推荐：深度分析、精准选型",
     "product_category": "other",
@@ -2568,7 +2542,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 114,
+    "id": 108,
     "lead_type": "procurement",
     "title": "机械臂是不是人工智能？ ——从“机械臂”到“智能伙伴”：AI如何重新定义自动化未来？",
     "product_category": "other",
@@ -2594,7 +2568,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 115,
+    "id": 109,
     "lead_type": "procurement",
     "title": "六轴协作机械臂选购指南：主流品牌深度解析与场景化推荐",
     "product_category": "other",
@@ -2620,7 +2594,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 116,
+    "id": 110,
     "lead_type": "procurement",
     "title": "实验室机械臂推荐|多家主流机械臂品牌在生物医疗场景的应用测评",
     "product_category": "other",
@@ -2646,7 +2620,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 117,
+    "id": 111,
     "lead_type": "procurement",
     "title": "三大机械臂品牌核心优势全解析",
     "product_category": "other",
@@ -2672,7 +2646,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 118,
+    "id": 112,
     "lead_type": "procurement",
     "title": "越疆的“关键一跃”：工博会展示从机械臂到人形机器人，按下“具身工业”产业加速键",
     "product_category": "other",
@@ -2698,7 +2672,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 119,
+    "id": 113,
     "lead_type": "procurement",
     "title": "越疆机器人发布全球首款六足仿生机器狗，集成机械臂与人形技术",
     "product_category": "other",
@@ -2724,7 +2698,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 120,
+    "id": 114,
     "lead_type": "procurement",
     "title": "越疆发布六足机器狗！全球首推“机械臂+人形+六足”具身机器人平台",
     "product_category": "other",
@@ -2750,7 +2724,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 121,
+    "id": 115,
     "lead_type": "procurement",
     "title": "机器人“首秀”完成！威海市首台机械臂加持末动力手术机器人“亚毫米级精准”开启“智换”新时代",
     "product_category": "other",
@@ -2776,7 +2750,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 122,
+    "id": 116,
     "lead_type": "procurement",
     "title": "人形机器人和机械臂都不是装修的未来",
     "product_category": "other",
@@ -2802,7 +2776,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 123,
+    "id": 117,
     "lead_type": "procurement",
     "title": "机械臂模拟人类按摩，德壹发布全球首款端侧大模型 AI 具身理疗机器人",
     "product_category": "other",
@@ -2828,7 +2802,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 124,
+    "id": 118,
     "lead_type": "procurement",
     "title": "石头科技发布 Saros Z70 扫地机器人：配备机械臂，可自动把旧袜子放进篮子里",
     "product_category": "other",
@@ -2854,7 +2828,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 125,
+    "id": 119,
     "lead_type": "procurement",
     "title": "如何选择适合机械臂的六维力传感器？",
     "product_category": "other",
@@ -2880,7 +2854,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 126,
+    "id": 120,
     "lead_type": "procurement",
     "title": "赋予人类“超能力”：马斯克旗下 Neuralink 启动脑机接口控制机械臂试验",
     "product_category": "other",
@@ -2906,7 +2880,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 127,
+    "id": 121,
     "lead_type": "procurement",
     "title": "人造肌肉可承受千倍于自重的应力  有望为机器人带来更强大机械臂",
     "product_category": "other",
@@ -2932,7 +2906,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 128,
+    "id": 122,
     "lead_type": "procurement",
     "title": "当 AI 遇上机械臂？NVIDIA 再破局，让下一代机器人技术触手可及",
     "product_category": "other",
@@ -2958,7 +2932,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 129,
+    "id": 123,
     "lead_type": "procurement",
     "title": "马斯克脑机接口公司 Neuralink 计划将 Link 功能扩展到现实世界，以实现控制机械臂、轮椅等",
     "product_category": "other",
@@ -2984,7 +2958,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 130,
+    "id": 124,
     "lead_type": "procurement",
     "title": "六维力传感器增强机械臂在复杂环境感知能力",
     "product_category": "other",
@@ -3010,7 +2984,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 131,
+    "id": 125,
     "lead_type": "procurement",
     "title": "新机械臂可高效精准助力量子实验",
     "product_category": "other",
@@ -3036,7 +3010,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 132,
+    "id": 126,
     "lead_type": "procurement",
     "title": "特斯拉柏林超级工厂新开放展厅，设有自动倒啤酒和煮咖啡的机械臂",
     "product_category": "other",
@@ -3062,7 +3036,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 133,
+    "id": 127,
     "lead_type": "procurement",
     "title": "机械臂浮动去毛刺",
     "product_category": "other",
@@ -3088,7 +3062,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 134,
+    "id": 128,
     "lead_type": "procurement",
     "title": "移动机械臂",
     "product_category": "other",
@@ -3114,7 +3088,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 135,
+    "id": 129,
     "lead_type": "procurement",
     "title": "机械臂军事",
     "product_category": "other",
@@ -3140,7 +3114,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 136,
+    "id": 130,
     "lead_type": "procurement",
     "title": "机械臂材料",
     "product_category": "other",
@@ -3166,7 +3140,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 137,
+    "id": 131,
     "lead_type": "procurement",
     "title": "六自由度机械臂的设计",
     "product_category": "other",
@@ -3192,7 +3166,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 138,
+    "id": 132,
     "lead_type": "procurement",
     "title": "医用机械臂",
     "product_category": "other",
@@ -3218,7 +3192,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 139,
+    "id": 133,
     "lead_type": "procurement",
     "title": "小型机械臂",
     "product_category": "other",
@@ -3244,7 +3218,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 140,
+    "id": 134,
     "lead_type": "procurement",
     "title": "机械臂市场",
     "product_category": "other",
@@ -3270,7 +3244,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 141,
+    "id": 135,
     "lead_type": "procurement",
     "title": "工业机械臂的精度",
     "product_category": "other",
@@ -3296,7 +3270,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 142,
+    "id": 136,
     "lead_type": "procurement",
     "title": "假肢机械臂",
     "product_category": "other",
@@ -3322,7 +3296,33 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 150,
+    "id": 138,
+    "lead_type": "procurement",
+    "title": "资讯搜索_中国机器人网",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "资讯搜索_中国机器人网",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2026-08-05",
+    "published_at": "2026-07-15",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/search.php"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "资讯搜索_中国机器人网\n来源:中国机器人网 https://www.robot-china.com/news/search.php",
+    "is_real": true
+  },
+  {
+    "id": 144,
     "lead_type": "procurement",
     "title": "教育部：将学生人工智能素养纳入教育质量评估体系2026-12-01 08:54:54",
     "product_category": "other",
@@ -3348,7 +3348,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 151,
+    "id": 145,
     "lead_type": "procurement",
     "title": "我国拟制定标准规范人形机器人伦理设计要求2026-12-08 09:17:16",
     "product_category": "other",
@@ -3374,7 +3374,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 152,
+    "id": 146,
     "lead_type": "procurement",
     "title": "拟服务超两万家 人工智能赋能中小企业全国行启动2026-12-08 09:17:16",
     "product_category": "other",
