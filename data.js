@@ -100,27 +100,27 @@ window.LEADS = [
   {
     "id": 2,
     "lead_type": "procurement",
-    "title": "山东墨龙石油机械股份有限公司车削中心采购项目评标结果公示公告(1)",
+    "title": "深南电路股份有限公司项目-AGV国际招标公告(1)",
     "product_category": "other",
     "product_category_raw": "示例类别",
     "components": ["待补充"],
     "demand_side_raw": "见公告原文",
     "demand_side_size": "medium",
-    "scale_raw": "山东墨龙石油机械股份有限公司车削中心采购项目评标结果公示公告(1)",
+    "scale_raw": "深南电路股份有限公司项目-AGV国际招标公告(1)",
     "est_qty_min": null,
     "est_qty_max": null,
     "qty_unit": "",
     "qty_period": "",
-    "regions": ["山东"],
+    "regions": ["国际"],
     "deadline": "2026-08-05",
     "published_at": "2026-07-15",
     "confidence": 0.7,
     "extract_notes": "自动抓取自 中招国际",
-    "sources": [{"source_name": "中招国际", "url": "https://www.chinabidding.com/bidDetail/263613066-BidResult.html"}],
+    "sources": [{"source_name": "中招国际", "url": "https://www.chinabidding.com/bidDetail/263614378.html"}],
     "status": "new",
     "status_note": "",
     "merged_count": 1,
-    "raw_content": "山东墨龙石油机械股份有限公司车削中心采购项目评标结果公示公告(1)\n来源:中招国际 https://www.chinabidding.com/bidDetail/263613066-BidResult.html",
+    "raw_content": "深南电路股份有限公司项目-AGV国际招标公告(1)\n来源:中招国际 https://www.chinabidding.com/bidDetail/263614378.html",
     "is_real": true
   },
   {
@@ -282,6 +282,58 @@ window.LEADS = [
   {
     "id": 12,
     "lead_type": "procurement",
+    "title": "意优科技携手英飞凌探索新一代机器人关节",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "意优科技携手英飞凌探索新一代机器人关节",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2027-01-07",
+    "published_at": "2026-12-17",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/17/97806.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "意优科技携手英飞凌探索新一代机器人关节\n来源:中国机器人网 https://www.robot-china.com/news/202612/17/97806.html",
+    "is_real": true
+  },
+  {
+    "id": 13,
+    "lead_type": "procurement",
+    "title": "物理AI迎资产重估！优必选CFO张钜：人形机器人定价锚转向交付与现金流，价值正回流本体",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "物理AI迎资产重估！优必选CFO张钜：人形机器人定价锚转向交付与现金流，价值正回流本体",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2027-01-07",
+    "published_at": "2026-12-17",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/17/97796.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "物理AI迎资产重估！优必选CFO张钜：人形机器人定价锚转向交付与现金流，价值正回流本体\n来源:中国机器人网 https://www.robot-china.com/news/202612/17/97796.html",
+    "is_real": true
+  },
+  {
+    "id": 14,
+    "lead_type": "procurement",
     "title": "墨影科技·起草单位丨《轮式人形机器人移动底盘技术规范》团体标准正式发布",
     "product_category": "other",
     "product_category_raw": "示例类别",
@@ -306,7 +358,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 13,
+    "id": 15,
     "lead_type": "procurement",
     "title": "从1到100丨墨影科技亮相XAIR 2026，打造机器人产业基础设施",
     "product_category": "other",
@@ -332,7 +384,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 14,
+    "id": 16,
     "lead_type": "procurement",
     "title": "6G物理智能新成果：中国电信展出生物机器人",
     "product_category": "other",
@@ -358,7 +410,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 15,
+    "id": 17,
     "lead_type": "procurement",
     "title": "开普勒与北美头部工业机器人企业达成合作",
     "product_category": "other",
@@ -384,7 +436,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 16,
+    "id": 18,
     "lead_type": "procurement",
     "title": "马斯克回应！Optimus被曝明年上岗清洁Cybercab 人形机器人应用场景再拓展",
     "product_category": "other",
@@ -410,7 +462,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 17,
+    "id": 19,
     "lead_type": "procurement",
     "title": "乐森机器人首家品牌体验店开业 “小型机器人乐园”搬进上海静安",
     "product_category": "other",
@@ -436,7 +488,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 18,
+    "id": 20,
     "lead_type": "procurement",
     "title": "Gartner：2027 年全球企业级智能机器人营收将达 540 亿美元",
     "product_category": "other",
@@ -462,7 +514,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 19,
+    "id": 21,
     "lead_type": "procurement",
     "title": "国产人形机器人规模占全球90%，相关企业已突破1500家",
     "product_category": "other",
@@ -488,7 +540,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 20,
+    "id": 22,
     "lead_type": "procurement",
     "title": "荣耀机器人闪电亮相墨西哥城漫威主题路跑（Marvel Run）",
     "product_category": "other",
@@ -514,7 +566,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 21,
+    "id": 23,
     "lead_type": "procurement",
     "title": "杰克艾妮人形机器人案例入选哈佛商学院，引发全球产业界深度思辨",
     "product_category": "other",
@@ -540,7 +592,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 22,
+    "id": 24,
     "lead_type": "procurement",
     "title": "从工业美学到吞吐效率，解读极智嘉爬杆机器人RS Hyper入围IFOY大奖实力",
     "product_category": "other",
@@ -566,7 +618,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 23,
+    "id": 25,
     "lead_type": "procurement",
     "title": "赛力斯发布物理AI品牌AIROB，人形机器人已进入超级工厂",
     "product_category": "other",
@@ -592,7 +644,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 24,
+    "id": 26,
     "lead_type": "procurement",
     "title": "沃尔沃汽车引入人形机器人 明年起机器人将参与造车",
     "product_category": "other",
@@ -618,7 +670,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 25,
+    "id": 27,
     "lead_type": "procurement",
     "title": "超600家展商竞逐机器人赛道, CES将上演全球产业较量",
     "product_category": "other",
@@ -644,7 +696,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 26,
+    "id": 28,
     "lead_type": "procurement",
     "title": "大捷智能受邀出席粤港澳大湾区人工智能与机器人产业大会作主题分享",
     "product_category": "other",
@@ -670,7 +722,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 27,
+    "id": 29,
     "lead_type": "procurement",
     "title": "连续两年登榜福布斯！库犸为何能跑出割草机器人出海加速度？",
     "product_category": "other",
@@ -696,7 +748,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 28,
+    "id": 30,
     "lead_type": "procurement",
     "title": "跃小灵家庭守护机器人京东众筹完成率超600%",
     "product_category": "other",
@@ -722,7 +774,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 29,
+    "id": 31,
     "lead_type": "procurement",
     "title": "新能安人形机器人全场景电池解决方案，已实现量产装机突围！",
     "product_category": "other",
@@ -748,7 +800,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 30,
+    "id": 32,
     "lead_type": "procurement",
     "title": "亚马逊正测试能爬楼梯的机器人，可从货车驶出将包裹配送到用户家门口",
     "product_category": "other",
@@ -774,7 +826,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 31,
+    "id": 33,
     "lead_type": "procurement",
     "title": "宇树科技王兴兴：具身智能机器人的“GPT时刻”基本已接近临界点",
     "product_category": "other",
@@ -800,7 +852,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 32,
+    "id": 34,
     "lead_type": "procurement",
     "title": "一键调用机器人技能！宇树开源Unitree RobotSkills技能库",
     "product_category": "other",
@@ -826,7 +878,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 33,
+    "id": 35,
     "lead_type": "procurement",
     "title": "中石油1128万元买零部件，研发防爆型人形机器人本体",
     "product_category": "other",
@@ -852,7 +904,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 34,
+    "id": 36,
     "lead_type": "procurement",
     "title": "民航物流再突破！中力机器人跑通深圳机场空陆无人物流全链路",
     "product_category": "other",
@@ -878,7 +930,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 35,
+    "id": 37,
     "lead_type": "procurement",
     "title": "2027年西部（成都）国际具身智能机器人展会",
     "product_category": "other",
@@ -904,7 +956,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 36,
+    "id": 38,
     "lead_type": "procurement",
     "title": "优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架",
     "product_category": "other",
@@ -930,7 +982,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 37,
+    "id": 39,
     "lead_type": "procurement",
     "title": "2026 高通具身智能与机器人开发者大赛圆满收官",
     "product_category": "other",
@@ -956,7 +1008,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 38,
+    "id": 40,
     "lead_type": "procurement",
     "title": "从全干式EMB到机器人关节：伯特利智能底盘与新业务布局",
     "product_category": "other",
@@ -982,7 +1034,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 39,
+    "id": 41,
     "lead_type": "procurement",
     "title": "机器人“闻”出味道新一代国产传感器加速赋能多元场景",
     "product_category": "other",
@@ -1005,58 +1057,6 @@ window.LEADS = [
     "status_note": "",
     "merged_count": 1,
     "raw_content": "机器人“闻”出味道新一代国产传感器加速赋能多元场景\n来源:中国机器人网 https://www.robot-china.com/news/202612/14/97749.html",
-    "is_real": true
-  },
-  {
-    "id": 40,
-    "lead_type": "procurement",
-    "title": "LG Display将于CES 2027展示新型机器人显示屏，专为人形机器人打造",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "LG Display将于CES 2027展示新型机器人显示屏，专为人形机器人打造",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2027-01-04",
-    "published_at": "2026-12-14",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/14/97748.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "LG Display将于CES 2027展示新型机器人显示屏，专为人形机器人打造\n来源:中国机器人网 https://www.robot-china.com/news/202612/14/97748.html",
-    "is_real": true
-  },
-  {
-    "id": 41,
-    "lead_type": "procurement",
-    "title": "Anthropic已下场造机器人！年薪41万美元招安全员，护航闭源权重走向端侧",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "Anthropic已下场造机器人！年薪41万美元招安全员，护航闭源权重走向端侧",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2027-01-04",
-    "published_at": "2026-12-14",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/14/97747.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "Anthropic已下场造机器人！年薪41万美元招安全员，护航闭源权重走向端侧\n来源:中国机器人网 https://www.robot-china.com/news/202612/14/97747.html",
     "is_real": true
   },
   {
