@@ -1,18 +1,17 @@
 [1/6] CCGP (主源)...
   CCGP: 0 条
 [chinabidding] 中招国际...
-  +6 条
+  +4 条
 [robot_industry] 中国机器人网...
-  +145 条
+  +140 条
 [cgpnews] 中国公共采购网...
-  +3 条
+  +6 条
 [ebnew] 必联网...
   +0 条
 [365trade] 中招联合...
-  +6 条
+  +0 条
 
-✓ /home/runner/work/leadbot/leadbot/data.js: 130 条 lead
-  124  中国机器人网
-    3  中招国际
-    2  中招联合
-    1  中国公共采购网
+✓ /home/runner/work/leadbot/leadbot/data.js: 127 条 lead
+  123  中国机器人网
+    2  中招国际
+    2  中国公共采购网
