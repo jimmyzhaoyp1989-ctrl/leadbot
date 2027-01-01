@@ -256,6 +256,110 @@ window.LEADS = [
   {
     "id": 10,
     "lead_type": "procurement",
+    "title": "陪伴机器人：家庭款与随身款分工，独居女性挑品牌的3个落点",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "陪伴机器人：家庭款与随身款分工，独居女性挑品牌的3个落点",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2027-01-21",
+    "published_at": "2026-12-31",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/31/97913.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "陪伴机器人：家庭款与随身款分工，独居女性挑品牌的3个落点\n来源:中国机器人网 https://www.robot-china.com/news/202612/31/97913.html",
+    "is_real": true
+  },
+  {
+    "id": 11,
+    "lead_type": "procurement",
+    "title": "为机器人而生，萝博动力以全链路自研发布 ROMOMO 高性能行星关节模组",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "为机器人而生，萝博动力以全链路自研发布 ROMOMO 高性能行星关节模组",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2027-01-21",
+    "published_at": "2026-12-31",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/31/97912.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "为机器人而生，萝博动力以全链路自研发布 ROMOMO 高性能行星关节模组\n来源:中国机器人网 https://www.robot-china.com/news/202612/31/97912.html",
+    "is_real": true
+  },
+  {
+    "id": 12,
+    "lead_type": "procurement",
+    "title": "“全栈派”走向产线——国内人形机器人厂商的两条路线",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "“全栈派”走向产线——国内人形机器人厂商的两条路线",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2027-01-21",
+    "published_at": "2026-12-31",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/31/97911.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "“全栈派”走向产线——国内人形机器人厂商的两条路线\n来源:中国机器人网 https://www.robot-china.com/news/202612/31/97911.html",
+    "is_real": true
+  },
+  {
+    "id": 13,
+    "lead_type": "procurement",
+    "title": "宇树机器人汽配产线多工种落地实践",
+    "product_category": "other",
+    "product_category_raw": "示例类别",
+    "components": ["待补充"],
+    "demand_side_raw": "见公告原文",
+    "demand_side_size": "medium",
+    "scale_raw": "宇树机器人汽配产线多工种落地实践",
+    "est_qty_min": null,
+    "est_qty_max": null,
+    "qty_unit": "",
+    "qty_period": "",
+    "regions": ["全国"],
+    "deadline": "2027-01-21",
+    "published_at": "2026-12-31",
+    "confidence": 0.7,
+    "extract_notes": "自动抓取自 中国机器人网",
+    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/31/97909.html"}],
+    "status": "new",
+    "status_note": "",
+    "merged_count": 1,
+    "raw_content": "宇树机器人汽配产线多工种落地实践\n来源:中国机器人网 https://www.robot-china.com/news/202612/31/97909.html",
+    "is_real": true
+  },
+  {
+    "id": 14,
+    "lead_type": "procurement",
     "title": "第6万台下线，穿山甲机器人领跑全球末端配送机器人（RoboPod）赛道",
     "product_category": "other",
     "product_category_raw": "示例类别",
@@ -280,7 +384,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 11,
+    "id": 15,
     "lead_type": "procurement",
     "title": "我原以为陪伴机器人得会聊天，migo 让我改了这个判断",
     "product_category": "other",
@@ -306,7 +410,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 12,
+    "id": 16,
     "lead_type": "procurement",
     "title": "优必猎发布《2027中国机器人产业与人才图鉴》",
     "product_category": "other",
@@ -332,7 +436,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 13,
+    "id": 17,
     "lead_type": "procurement",
     "title": "宇树机器人汽配产线多工种落地实践",
     "product_category": "other",
@@ -358,7 +462,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 14,
+    "id": 18,
     "lead_type": "procurement",
     "title": "国际舞台又一中国品牌出圈！灵颜科技超仿生机器人将首登 CES 2027",
     "product_category": "other",
@@ -384,7 +488,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 15,
+    "id": 19,
     "lead_type": "procurement",
     "title": "多品牌集结杜米星球上海首店 消费机器人渠道模式迎行业验证",
     "product_category": "other",
@@ -410,7 +514,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 16,
+    "id": 20,
     "lead_type": "procurement",
     "title": "场景牵线、供需聚力，“向新而行”AI+机器人场景推介及供需对接会成功举办",
     "product_category": "other",
@@ -436,7 +540,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 17,
+    "id": 21,
     "lead_type": "procurement",
     "title": "人形机器人进客厅，终于不是伪命题了？",
     "product_category": "other",
@@ -462,7 +566,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 18,
+    "id": 22,
     "lead_type": "procurement",
     "title": "智元发布超拟人高阶智能机器人NORA：全球首个具身偶像正式亮相",
     "product_category": "other",
@@ -488,7 +592,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 19,
+    "id": 23,
     "lead_type": "procurement",
     "title": "第三届亚洲（北京）机器人产业链展聚焦产业链与资本双向奔赴",
     "product_category": "other",
@@ -514,7 +618,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 20,
+    "id": 24,
     "lead_type": "procurement",
     "title": "人形机器人“坐进”挖掘机：西松建设与Donut Robotics探索既有工程机械自主作业",
     "product_category": "other",
@@ -540,7 +644,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 21,
+    "id": 25,
     "lead_type": "procurement",
     "title": "剑指GPT-Ada！赛索德智能凭一套 RSI 框架领跑机器人与自动驾驶多项基准",
     "product_category": "other",
@@ -566,7 +670,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 22,
+    "id": 26,
     "lead_type": "procurement",
     "title": "川崎重工CEO公开质疑人形机器人量产价值，“样样都会” 可能变成 “样样不精”",
     "product_category": "other",
@@ -592,7 +696,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 23,
+    "id": 27,
     "lead_type": "procurement",
     "title": "软银与大和房屋联手测试人形机器人：从铺设地板做起，缓解日本建筑业用工荒",
     "product_category": "other",
@@ -618,7 +722,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 24,
+    "id": 28,
     "lead_type": "procurement",
     "title": "物流降本 65.2%！中力潜伏式 AMR 机器人助力汽配巨头智造升级",
     "product_category": "other",
@@ -644,7 +748,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 25,
+    "id": 29,
     "lead_type": "procurement",
     "title": "从机器人技术创新到整机落地 这届开发者成果亮眼",
     "product_category": "other",
@@ -670,7 +774,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 26,
+    "id": 30,
     "lead_type": "procurement",
     "title": "Anthropic联合Arm开发模型硬件标准，让AI智能体操控物理设备",
     "product_category": "other",
@@ -696,7 +800,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 27,
+    "id": 31,
     "lead_type": "procurement",
     "title": "人形机器人腱绳材料厂商推荐怎么看？三类材料路线对比",
     "product_category": "other",
@@ -722,7 +826,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 28,
+    "id": 32,
     "lead_type": "procurement",
     "title": "2吨级！韩国超大型人形机器人亮相，双臂可举600公斤",
     "product_category": "other",
@@ -748,7 +852,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 29,
+    "id": 33,
     "lead_type": "procurement",
     "title": "“向新而行”AI+机器人场景推介及供需对接会即将举办，四大亮点抢先看！",
     "product_category": "other",
@@ -774,7 +878,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 30,
+    "id": 34,
     "lead_type": "procurement",
     "title": "新能安在人形机器人领域的电池实力如何？一份从样机到量产的答卷",
     "product_category": "other",
@@ -800,7 +904,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 31,
+    "id": 35,
     "lead_type": "procurement",
     "title": "新能安在人形机器人领域的电池实力如何？一份从样机到量产的答卷",
     "product_category": "other",
@@ -826,7 +930,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 32,
+    "id": 36,
     "lead_type": "procurement",
     "title": "「机器人+」多场景复购、单店月流水20万、出海全链路跑通：智平方的商业化账本，不止一页",
     "product_category": "other",
@@ -852,7 +956,7 @@ window.LEADS = [
     "is_real": true
   },
   {
-    "id": 33,
+    "id": 37,
     "lead_type": "procurement",
     "title": "泽宇智能：配网带电作业机器人的融合技术方案",
     "product_category": "other",
@@ -875,110 +979,6 @@ window.LEADS = [
     "status_note": "",
     "merged_count": 1,
     "raw_content": "泽宇智能：配网带电作业机器人的融合技术方案\n来源:中国机器人网 https://www.robot-china.com/news/202612/22/97843.html",
-    "is_real": true
-  },
-  {
-    "id": 34,
-    "lead_type": "procurement",
-    "title": "GPT-Ada让机器人20分钟学会弹钢琴！",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "GPT-Ada让机器人20分钟学会弹钢琴！",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2027-01-12",
-    "published_at": "2026-12-22",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/22/97841.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "GPT-Ada让机器人20分钟学会弹钢琴！\n来源:中国机器人网 https://www.robot-china.com/news/202612/22/97841.html",
-    "is_real": true
-  },
-  {
-    "id": 35,
-    "lead_type": "procurement",
-    "title": "丝路视觉携手湖北人形机器人创新中心达成战略合作，前瞻布局具身智能训练赛道",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "丝路视觉携手湖北人形机器人创新中心达成战略合作，前瞻布局具身智能训练赛道",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["湖北"],
-    "deadline": "2027-01-12",
-    "published_at": "2026-12-22",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/22/97840.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "丝路视觉携手湖北人形机器人创新中心达成战略合作，前瞻布局具身智能训练赛道\n来源:中国机器人网 https://www.robot-china.com/news/202612/22/97840.html",
-    "is_real": true
-  },
-  {
-    "id": 36,
-    "lead_type": "procurement",
-    "title": "紫东太初开源具身智能新模型 支持机器人规划与自主纠错",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "紫东太初开源具身智能新模型 支持机器人规划与自主纠错",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["全国"],
-    "deadline": "2027-01-11",
-    "published_at": "2026-12-21",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/21/97834.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "紫东太初开源具身智能新模型 支持机器人规划与自主纠错\n来源:中国机器人网 https://www.robot-china.com/news/202612/21/97834.html",
-    "is_real": true
-  },
-  {
-    "id": 37,
-    "lead_type": "procurement",
-    "title": "自变量机器人6项科研成果获国际学术界认可",
-    "product_category": "other",
-    "product_category_raw": "示例类别",
-    "components": ["待补充"],
-    "demand_side_raw": "见公告原文",
-    "demand_side_size": "medium",
-    "scale_raw": "自变量机器人6项科研成果获国际学术界认可",
-    "est_qty_min": null,
-    "est_qty_max": null,
-    "qty_unit": "",
-    "qty_period": "",
-    "regions": ["国际"],
-    "deadline": "2027-01-11",
-    "published_at": "2026-12-21",
-    "confidence": 0.7,
-    "extract_notes": "自动抓取自 中国机器人网",
-    "sources": [{"source_name": "中国机器人网", "url": "https://www.robot-china.com/news/202612/21/97831.html"}],
-    "status": "new",
-    "status_note": "",
-    "merged_count": 1,
-    "raw_content": "自变量机器人6项科研成果获国际学术界认可\n来源:中国机器人网 https://www.robot-china.com/news/202612/21/97831.html",
     "is_real": true
   },
   {
